@@ -1,2 +1,3 @@
 My first Git file
 Second line added
+Updated from Day 2
